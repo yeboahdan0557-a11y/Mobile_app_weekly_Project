@@ -1,6 +1,6 @@
 import 'package:test/test.dart';
 
-import '../lib/ticket_system.dart';
+import 'package:week8_midsem/ticket_system.dart';
 
 void main() {
   group('TicketSale and SalesSummaryReport Tests', () {

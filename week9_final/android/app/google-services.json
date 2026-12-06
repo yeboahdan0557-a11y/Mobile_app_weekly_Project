@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "340424671327",
+    "project_id": "inft425-chat-yeboah-daniel",
+    "storage_bucket": "inft425-chat-yeboah-daniel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340424671327:android:08205218b2950963581bea",
+        "android_client_info": {
+          "package_name": "com.example.week9_final"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "340424671327-rsnbfddq8eeb9dutj576higclob1rhlh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD1BfTcUtFcpT2MxomimqAcHpakL4UhAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "340424671327-rsnbfddq8eeb9dutj576higclob1rhlh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

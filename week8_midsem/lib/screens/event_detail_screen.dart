@@ -24,7 +24,7 @@ class EventDetailScreen extends StatelessWidget {
                 tag: 'event_avatar_${event.id}',
                 child: CircleAvatar(
                   radius: 48,
-                  backgroundColor: themeData.colorScheme.primary.withOpacity(0.1),
+                  backgroundColor: themeData.colorScheme.primary.withValues(alpha: 0.1),
                   child: Icon(Icons.event, size: 48, color: themeData.colorScheme.primary),
                 ),
               ),
@@ -77,7 +77,7 @@ class EventDetailScreen extends StatelessWidget {
             const SizedBox(height: 24),
             const Center(
               child: Text(
-                'Built by Yeboah Daniel — ID: 224ES02003711 ',
+                'Built by Yeboah Daniel — ID: 224ES02003711',
                 style: TextStyle(fontStyle: FontStyle.italic),
               ),
             ),
